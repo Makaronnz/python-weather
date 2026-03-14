@@ -59,7 +59,3 @@ Time of Day: Day
 2. It sends a GET request to the **Open-Meteo Geocoding API** to fetch the latitude and longitude.
 3. Using those coordinates, it queries the **Open-Meteo Weather API** to pull current meteorological conditions.
 4. Finally, it cleanly formats and prints the results to the console.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
